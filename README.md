@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fernando Gianzanti 👋</h1>
 
 <p align="center">
-  <b>ABAP Developer @ SAP</b> · Computer Engineering student at FSA · Founder of a tech consultancy
+  <b>ABAP Developer @ SAP</b> · Computer Engineer · Founder of a tech consultancy
 </p>
 
 <p align="center">
